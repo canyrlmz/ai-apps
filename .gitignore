@@ -1,0 +1,6 @@
+# Week-06 data set is larger than the GitHub 100 MB file limit
+Week-06/creditcard.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
